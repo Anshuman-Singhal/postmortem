@@ -12,6 +12,10 @@ normalize messy operational data before reasoning over it, separate
 chronology from diagnosis, make every claim auditable, and measure
 the diagnosis instead of asserting it.
 
+For the full mechanics (the exact scoring arithmetic, the timeline
+and clustering rules, the data model, how to add a failure family,
+and the known limitations), see [ARCHITECTURE.md](ARCHITECTURE.md).
+
 ## Run it
 
 Requirements: Node 18 or newer. Nothing to install. No API keys, no
@@ -83,7 +87,7 @@ Five stages, each a small module with its own tests (src/):
 
 ## The six fixture incidents
 
-Simulated, multi-service, 55 to 69 log lines each, generated
+Simulated, multi-service, 57 to 69 log lines each, generated
 deterministically by scripts/generate-fixtures.js and committed as
 files under fixtures/incidents/. Each story includes normal traffic
 before and after, warning signals before the first error where the
@@ -157,6 +161,7 @@ to what the runner actually measures.
 ## Project layout
 
 PLAN.md is the build specification and carries the Build Log.
+ARCHITECTURE.md is the deep dive into how the system works.
 Source lives in src/ (the five stages plus the orchestrator),
 fixtures/ (incidents and labels), eval/ (runner and results),
 scripts/ (the deterministic fixture generator), tests/ (28 tests
