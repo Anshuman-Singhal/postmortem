@@ -1,0 +1,59 @@
+{"ts":"2026-11-18T07:00:00.000Z","service":"recommendation-service","level":"INFO","msg":"recommendations served status=200 duration_ms=90 cache_items=12000"}
+{"ts":"2026-11-18T07:00:35.000Z","service":"recommendation-service","level":"WARN","msg":"heap used at 82 percent: heap_mb=1640 of 2000 cache_items=184000"}
+{"ts":"2026-11-18T07:01:15.000Z","service":"recommendation-service","level":"WARN","msg":"memory usage at 88 percent: heap_mb=1760 of 2000 full gc count=12"}
+{"ts":"2026-11-18T07:01:45.000Z","service":"api-gateway","level":"INFO","msg":"request completed status=200 path=/recommend duration_ms=140"}
+{"ts":"2026-11-18T07:02:20.000Z","service":"recommendation-service","level":"WARN","msg":"heap used at 93 percent: heap_mb=1860 of 2000 gc overhead rising"}
+{"ts":"2026-11-18T07:02:48.000Z","service":"recommendation-service","level":"ERROR","msg":"Full GC overhead limit exceeded: heap at 97 percent, pausing requests"}
+{"ts":"2026-11-18T07:03:03.000Z","service":"recommendation-service","level":"FATAL","msg":"OutOfMemoryError: Java heap space: OOMKilled container exceeded memory limit 2000MB"}
+{"ts":"2026-11-18T07:03:11.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=503 path=/recommend duration_ms=3000 request=req-2064"}
+{"ts":"2026-11-18T07:03:23.000Z","service":"recommendation-service","level":"INFO","msg":"service restarted: restart count=1 heap_mb=310 of 2000"}
+{"ts":"2026-11-18T07:04:03.000Z","service":"recommendation-service","level":"WARN","msg":"heap used at 85 percent: heap_mb=1700 of 2000 cache_items=201000"}
+{"ts":"2026-11-18T07:04:38.000Z","service":"recommendation-service","level":"WARN","msg":"memory usage at 94 percent: heap_mb=1880 of 2000 full gc count=19"}
+{"ts":"2026-11-18T07:04:58.000Z","service":"recommendation-service","level":"FATAL","msg":"OutOfMemoryError: heap space exhausted: OOMKilled container exceeded memory limit 2000MB restart count=2"}
+{"ts":"2026-11-18T07:05:05.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=503 path=/recommend request=req-2071"}
+{"ts":"2026-11-18T07:05:12.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=503 path=/recommend request=req-2078"}
+{"ts":"2026-11-18T07:05:19.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=503 path=/recommend request=req-2085"}
+{"ts":"2026-11-18T07:05:26.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=503 path=/recommend request=req-2092"}
+{"ts":"2026-11-18T07:05:33.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=503 path=/recommend request=req-2099"}
+{"ts":"2026-11-18T07:05:40.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=503 path=/recommend request=req-2106"}
+{"ts":"2026-11-18T07:05:47.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=503 path=/recommend request=req-2113"}
+{"ts":"2026-11-18T07:05:54.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=503 path=/recommend request=req-2120"}
+{"ts":"2026-11-18T07:06:01.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=503 path=/recommend request=req-2127"}
+{"ts":"2026-11-18T07:06:08.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=503 path=/recommend request=req-2134"}
+{"ts":"2026-11-18T07:06:15.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=503 path=/recommend request=req-2141"}
+{"ts":"2026-11-18T07:06:33.000Z","service":"recommendation-service","level":"WARN","msg":"heap used at 87 percent: heap_mb=1740 of 2000 cache_items=219000"}
+{"ts":"2026-11-18T07:06:42.000Z","service":"recommendation-service","level":"WARN","msg":"memory usage at 90 percent: heap_mb=1800 of 2000 full gc count=22"}
+{"ts":"2026-11-18T07:06:51.000Z","service":"recommendation-service","level":"WARN","msg":"memory usage at 91 percent: heap_mb=1812 of 2000 full gc count=23"}
+{"ts":"2026-11-18T07:07:00.000Z","service":"recommendation-service","level":"WARN","msg":"memory usage at 92 percent: heap_mb=1824 of 2000 full gc count=24"}
+{"ts":"2026-11-18T07:07:09.000Z","service":"recommendation-service","level":"WARN","msg":"memory usage at 93 percent: heap_mb=1836 of 2000 full gc count=25"}
+{"ts":"2026-11-18T07:07:18.000Z","service":"recommendation-service","level":"WARN","msg":"memory usage at 94 percent: heap_mb=1848 of 2000 full gc count=26"}
+{"ts":"2026-11-18T07:07:27.000Z","service":"recommendation-service","level":"WARN","msg":"memory usage at 95 percent: heap_mb=1860 of 2000 full gc count=27"}
+{"ts":"2026-11-18T07:07:34.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=503 path=/recommend duration_ms=2800 request=req-2148"}
+{"ts":"2026-11-18T07:07:41.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=503 path=/recommend duration_ms=2800 request=req-2155"}
+{"ts":"2026-11-18T07:07:48.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=503 path=/recommend duration_ms=2800 request=req-2162"}
+{"ts":"2026-11-18T07:07:55.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=503 path=/recommend duration_ms=2800 request=req-2169"}
+{"ts":"2026-11-18T07:08:02.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=503 path=/recommend duration_ms=2800 request=req-2176"}
+{"ts":"2026-11-18T07:08:09.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=503 path=/recommend duration_ms=2800 request=req-2183"}
+{"ts":"2026-11-18T07:08:21.000Z","service":"recommendation-service","level":"INFO","msg":"service restarted: restart count=2 heap_mb=295 of 2000, restarting again in loop"}
+{"ts":"2026-11-18T07:08:59.000Z","service":"recommendation-service","level":"WARN","msg":"heap used at 89 percent: heap_mb=1780 of 2000 after restart"}
+{"ts":"2026-11-18T07:09:21.000Z","service":"recommendation-service","level":"FATAL","msg":"OutOfMemoryError: OOMKilled container exceeded memory limit restart count=3 crashloop detected"}
+{"ts":"2026-11-18T07:09:29.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=503 path=/recommend request=req-2190"}
+{"ts":"2026-11-18T07:09:37.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=503 path=/recommend request=req-2197"}
+{"ts":"2026-11-18T07:09:45.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=503 path=/recommend request=req-2204"}
+{"ts":"2026-11-18T07:09:53.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=503 path=/recommend request=req-2211"}
+{"ts":"2026-11-18T07:10:01.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=503 path=/recommend request=req-2218"}
+{"ts":"2026-11-18T07:10:10.000Z","service":"recommendation-service","level":"WARN","msg":"heap used at 91 percent: heap_mb=1820 of 2000 cache_items=232000"}
+{"ts":"2026-11-18T07:10:19.000Z","service":"recommendation-service","level":"WARN","msg":"heap used at 92 percent: heap_mb=1834 of 2000 cache_items=233000"}
+{"ts":"2026-11-18T07:10:28.000Z","service":"recommendation-service","level":"WARN","msg":"heap used at 93 percent: heap_mb=1848 of 2000 cache_items=234000"}
+{"ts":"2026-11-18T07:10:37.000Z","service":"recommendation-service","level":"WARN","msg":"heap used at 94 percent: heap_mb=1862 of 2000 cache_items=235000"}
+{"ts":"2026-11-18T07:10:46.000Z","service":"api-gateway","level":"ERROR","msg":"upstream timeout waiting for recommendation-service response request=req-2225"}
+{"ts":"2026-11-18T07:10:54.000Z","service":"api-gateway","level":"ERROR","msg":"upstream timeout waiting for recommendation-service response request=req-2232"}
+{"ts":"2026-11-18T07:11:09.000Z","service":"worker","level":"INFO","msg":"batch job completed count=18 (unaffected service)"}
+{"ts":"2026-11-18T07:11:27.000Z","service":"api-gateway","level":"INFO","msg":"request completed status=200 path=/home duration_ms=44"}
+{"ts":"2026-11-18T07:11:35.000Z","service":"recommendation-service","level":"ERROR","msg":"request dropped: heap at 96 percent, shedding load to protect process"}
+{"ts":"2026-11-18T07:11:43.000Z","service":"recommendation-service","level":"ERROR","msg":"request dropped: heap at 96 percent, shedding load to protect process"}
+{"ts":"2026-11-18T07:11:51.000Z","service":"recommendation-service","level":"ERROR","msg":"request dropped: heap at 96 percent, shedding load to protect process"}
+{"ts":"2026-11-18T07:12:16.000Z","service":"recommendation-service","level":"INFO","msg":"service reverted to previous build v1.9.2 by operator to stop crashloop"}
+{"ts":"2026-11-18T07:12:36.000Z","service":"recommendation-service","level":"INFO","msg":"heap stable at 41 percent: heap_mb=820 of 2000 service healthy"}
+{"ts":"2026-11-18T07:12:50.000Z","service":"api-gateway","level":"INFO","msg":"request completed status=200 path=/recommend duration_ms=110"}
+{"ts":"2026-11-18T07:13:06.000Z","service":"recommendation-service","level":"INFO","msg":"recommendations served status=200 duration_ms=95"}

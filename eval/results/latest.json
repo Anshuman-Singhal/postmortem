@@ -1,0 +1,90 @@
+{
+  "isFixtureBased": true,
+  "note": "Simulated incidents authored for this project (n = 6). Measures whether the system implements its stated reasoning, not real-world diagnostic accuracy.",
+  "cases": 6,
+  "top1Accuracy": 1,
+  "top3Accuracy": 1,
+  "top1Hits": 6,
+  "top3Hits": 6,
+  "meanReciprocalRank": 1,
+  "perCase": [
+    {
+      "fixture": "db-pool-exhaustion.jsonl",
+      "expected": "db-pool-exhaustion",
+      "predictedTop1": "db-pool-exhaustion",
+      "rankOfExpected": 1,
+      "top1": true,
+      "top3": true,
+      "ranked": [
+        "db-pool-exhaustion",
+        "upstream-dependency-outage"
+      ],
+      "topScore": 490
+    },
+    {
+      "fixture": "bad-deploy-cascade.jsonl",
+      "expected": "bad-deploy",
+      "predictedTop1": "bad-deploy",
+      "rankOfExpected": 1,
+      "top1": true,
+      "top3": true,
+      "ranked": [
+        "bad-deploy",
+        "cache-stampede"
+      ],
+      "topScore": 344
+    },
+    {
+      "fixture": "disk-full.jsonl",
+      "expected": "disk-full",
+      "predictedTop1": "disk-full",
+      "rankOfExpected": 1,
+      "top1": true,
+      "top3": true,
+      "ranked": [
+        "disk-full",
+        "db-pool-exhaustion"
+      ],
+      "topScore": 586
+    },
+    {
+      "fixture": "upstream-outage.jsonl",
+      "expected": "upstream-dependency-outage",
+      "predictedTop1": "upstream-dependency-outage",
+      "rankOfExpected": 1,
+      "top1": true,
+      "top3": true,
+      "ranked": [
+        "upstream-dependency-outage",
+        "db-pool-exhaustion"
+      ],
+      "topScore": 580
+    },
+    {
+      "fixture": "memory-leak-crashloop.jsonl",
+      "expected": "memory-leak-oom",
+      "predictedTop1": "memory-leak-oom",
+      "rankOfExpected": 1,
+      "top1": true,
+      "top3": true,
+      "ranked": [
+        "memory-leak-oom",
+        "upstream-dependency-outage"
+      ],
+      "topScore": 378
+    },
+    {
+      "fixture": "cache-stampede.jsonl",
+      "expected": "cache-stampede",
+      "predictedTop1": "cache-stampede",
+      "rankOfExpected": 1,
+      "top1": true,
+      "top3": true,
+      "ranked": [
+        "cache-stampede",
+        "db-pool-exhaustion"
+      ],
+      "topScore": 566
+    }
+  ]
+}

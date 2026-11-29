@@ -1,0 +1,58 @@
+{"ts":"2026-11-16T03:00:00.000Z","service":"media-service","level":"INFO","msg":"upload completed file=img-8812 size_kb=420 status=200"}
+{"ts":"2026-11-16T03:00:30.000Z","service":"postgres","level":"INFO","msg":"checkpoint complete wrote=655 buffers"}
+{"ts":"2026-11-16T03:01:10.000Z","service":"media-service","level":"WARN","msg":"disk usage at 81 percent on volume /data: used_gb=162 of 200"}
+{"ts":"2026-11-16T03:02:00.000Z","service":"worker","level":"INFO","msg":"thumbnail job completed count=24"}
+{"ts":"2026-11-16T03:02:45.000Z","service":"media-service","level":"WARN","msg":"disk usage at 89 percent on volume /data: used_gb=178 of 200"}
+{"ts":"2026-11-16T03:03:15.000Z","service":"postgres","level":"WARN","msg":"disk usage at 92 percent on volume /data: used_gb=184 of 200"}
+{"ts":"2026-11-16T03:03:40.000Z","service":"media-service","level":"ERROR","msg":"upload failed: No space left on device (ENOSPC) file=img-9017"}
+{"ts":"2026-11-16T03:03:48.000Z","service":"postgres","level":"ERROR","msg":"failed to write WAL segment: No space left on device (ENOSPC)"}
+{"ts":"2026-11-16T03:03:54.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=500 path=/upload duration_ms=310 request=req-1686"}
+{"ts":"2026-11-16T03:04:03.000Z","service":"media-service","level":"ERROR","msg":"upload failed: No space left on device (ENOSPC) file=img-9020"}
+{"ts":"2026-11-16T03:04:12.000Z","service":"media-service","level":"ERROR","msg":"upload failed: No space left on device (ENOSPC) file=img-9021"}
+{"ts":"2026-11-16T03:04:21.000Z","service":"media-service","level":"ERROR","msg":"upload failed: No space left on device (ENOSPC) file=img-9022"}
+{"ts":"2026-11-16T03:04:30.000Z","service":"media-service","level":"ERROR","msg":"upload failed: No space left on device (ENOSPC) file=img-9023"}
+{"ts":"2026-11-16T03:04:39.000Z","service":"media-service","level":"ERROR","msg":"upload failed: No space left on device (ENOSPC) file=img-9024"}
+{"ts":"2026-11-16T03:04:48.000Z","service":"media-service","level":"ERROR","msg":"upload failed: No space left on device (ENOSPC) file=img-9025"}
+{"ts":"2026-11-16T03:04:57.000Z","service":"media-service","level":"ERROR","msg":"upload failed: No space left on device (ENOSPC) file=img-9026"}
+{"ts":"2026-11-16T03:05:06.000Z","service":"media-service","level":"ERROR","msg":"upload failed: No space left on device (ENOSPC) file=img-9027"}
+{"ts":"2026-11-16T03:05:15.000Z","service":"media-service","level":"ERROR","msg":"upload failed: No space left on device (ENOSPC) file=img-9028"}
+{"ts":"2026-11-16T03:05:24.000Z","service":"media-service","level":"ERROR","msg":"upload failed: No space left on device (ENOSPC) file=img-9029"}
+{"ts":"2026-11-16T03:05:33.000Z","service":"media-service","level":"ERROR","msg":"upload failed: No space left on device (ENOSPC) file=img-9030"}
+{"ts":"2026-11-16T03:05:42.000Z","service":"media-service","level":"ERROR","msg":"upload failed: No space left on device (ENOSPC) file=img-9031"}
+{"ts":"2026-11-16T03:05:51.000Z","service":"media-service","level":"ERROR","msg":"upload failed: No space left on device (ENOSPC) file=img-9032"}
+{"ts":"2026-11-16T03:05:59.000Z","service":"postgres","level":"ERROR","msg":"could not write temporary file: No space left on device (ENOSPC)"}
+{"ts":"2026-11-16T03:06:07.000Z","service":"postgres","level":"ERROR","msg":"could not write temporary file: No space left on device (ENOSPC)"}
+{"ts":"2026-11-16T03:06:15.000Z","service":"postgres","level":"ERROR","msg":"could not write temporary file: No space left on device (ENOSPC)"}
+{"ts":"2026-11-16T03:06:23.000Z","service":"postgres","level":"ERROR","msg":"could not write temporary file: No space left on device (ENOSPC)"}
+{"ts":"2026-11-16T03:06:31.000Z","service":"postgres","level":"ERROR","msg":"could not write temporary file: No space left on device (ENOSPC)"}
+{"ts":"2026-11-16T03:06:39.000Z","service":"postgres","level":"ERROR","msg":"could not write temporary file: No space left on device (ENOSPC)"}
+{"ts":"2026-11-16T03:06:47.000Z","service":"postgres","level":"ERROR","msg":"could not write temporary file: No space left on device (ENOSPC)"}
+{"ts":"2026-11-16T03:06:55.000Z","service":"postgres","level":"ERROR","msg":"could not write temporary file: No space left on device (ENOSPC)"}
+{"ts":"2026-11-16T03:07:03.000Z","service":"postgres","level":"ERROR","msg":"could not write temporary file: No space left on device (ENOSPC)"}
+{"ts":"2026-11-16T03:07:11.000Z","service":"postgres","level":"ERROR","msg":"could not write temporary file: No space left on device (ENOSPC)"}
+{"ts":"2026-11-16T03:07:21.000Z","service":"worker","level":"INFO","msg":"thumbnail job queued count=12 (writes paused)"}
+{"ts":"2026-11-16T03:07:28.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=500 path=/upload request=req-1693"}
+{"ts":"2026-11-16T03:07:35.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=500 path=/upload request=req-1700"}
+{"ts":"2026-11-16T03:07:42.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=500 path=/upload request=req-1707"}
+{"ts":"2026-11-16T03:07:49.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=500 path=/upload request=req-1714"}
+{"ts":"2026-11-16T03:07:56.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=500 path=/upload request=req-1721"}
+{"ts":"2026-11-16T03:08:03.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=500 path=/upload request=req-1728"}
+{"ts":"2026-11-16T03:08:10.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=500 path=/upload request=req-1735"}
+{"ts":"2026-11-16T03:08:17.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=500 path=/upload request=req-1742"}
+{"ts":"2026-11-16T03:08:24.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=500 path=/upload request=req-1749"}
+{"ts":"2026-11-16T03:08:31.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=500 path=/upload request=req-1756"}
+{"ts":"2026-11-16T03:08:38.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=500 path=/upload request=req-1763"}
+{"ts":"2026-11-16T03:08:50.000Z","service":"worker","level":"ERROR","msg":"thumbnail job failed: write failed with ENOSPC on volume /data"}
+{"ts":"2026-11-16T03:08:57.000Z","service":"media-service","level":"ERROR","msg":"upload failed: No space left on device (ENOSPC) file=img-9040"}
+{"ts":"2026-11-16T03:09:04.000Z","service":"media-service","level":"ERROR","msg":"upload failed: No space left on device (ENOSPC) file=img-9041"}
+{"ts":"2026-11-16T03:09:11.000Z","service":"media-service","level":"ERROR","msg":"upload failed: No space left on device (ENOSPC) file=img-9042"}
+{"ts":"2026-11-16T03:09:18.000Z","service":"media-service","level":"ERROR","msg":"upload failed: No space left on device (ENOSPC) file=img-9043"}
+{"ts":"2026-11-16T03:09:26.000Z","service":"postgres","level":"ERROR","msg":"could not obtain a connection: database is rejecting connections after write failure"}
+{"ts":"2026-11-16T03:09:33.000Z","service":"postgres","level":"ERROR","msg":"could not obtain a connection: database is rejecting connections after write failure"}
+{"ts":"2026-11-16T03:09:43.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=500 path=/checkout duration_ms=280 request=req-1770"}
+{"ts":"2026-11-16T03:10:03.000Z","service":"media-service","level":"INFO","msg":"operator cleanup started: removing rotated logs older than 7 days from /data/logs"}
+{"ts":"2026-11-16T03:10:38.000Z","service":"media-service","level":"INFO","msg":"cleanup complete: freed_gb=41 disk usage at 58 percent on volume /data"}
+{"ts":"2026-11-16T03:10:48.000Z","service":"postgres","level":"INFO","msg":"checkpoint complete wrote=301 buffers: writes restored"}
+{"ts":"2026-11-16T03:11:00.000Z","service":"media-service","level":"INFO","msg":"upload completed file=img-9101 size_kb=380 status=200"}
+{"ts":"2026-11-16T03:11:15.000Z","service":"api-gateway","level":"INFO","msg":"request completed status=200 path=/upload duration_ms=240"}
+{"ts":"2026-11-16T03:11:33.000Z","service":"media-service","level":"INFO","msg":"service healthy: disk headroom restored on volume /data"}

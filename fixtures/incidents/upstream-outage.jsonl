@@ -1,0 +1,57 @@
+{"ts":"2026-11-17T18:00:00.000Z","service":"checkout-service","level":"INFO","msg":"checkout completed order=77101 status=200 duration_ms=240"}
+{"ts":"2026-11-17T18:00:20.000Z","service":"payment-service","level":"INFO","msg":"payment succeeded provider_ref=pay-881 amount_cents=4200"}
+{"ts":"2026-11-17T18:00:36.000Z","service":"auth-service","level":"INFO","msg":"token validation ok user_count_active=188"}
+{"ts":"2026-11-17T18:00:48.000Z","service":"checkout-service","level":"INFO","msg":"cart viewed status=200 duration_ms=60"}
+{"ts":"2026-11-17T18:01:16.000Z","service":"payment-service","level":"WARN","msg":"payment provider response time degraded: latency_ms=2400 p95 above threshold"}
+{"ts":"2026-11-17T18:01:38.000Z","service":"payment-service","level":"WARN","msg":"payment provider latency rising: latency_ms=4100 retries=1"}
+{"ts":"2026-11-17T18:01:56.000Z","service":"payment-service","level":"ERROR","msg":"payment provider timeout after 10000ms: upstream timeout for provider charge request=req-1777"}
+{"ts":"2026-11-17T18:02:03.000Z","service":"payment-service","level":"ERROR","msg":"upstream unavailable: payment provider returned 503 for charge request=req-1784"}
+{"ts":"2026-11-17T18:02:09.000Z","service":"checkout-service","level":"ERROR","msg":"payment failed: dependency unavailable for order=77109 request=req-1791"}
+{"ts":"2026-11-17T18:02:14.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=502 path=/checkout duration_ms=10040 request=req-1798"}
+{"ts":"2026-11-17T18:02:22.000Z","service":"payment-service","level":"ERROR","msg":"payment provider timeout after 10000ms: upstream timeout attempt=0 request=req-1805"}
+{"ts":"2026-11-17T18:02:30.000Z","service":"payment-service","level":"ERROR","msg":"payment provider timeout after 10000ms: upstream timeout attempt=1 request=req-1812"}
+{"ts":"2026-11-17T18:02:38.000Z","service":"payment-service","level":"ERROR","msg":"payment provider timeout after 10000ms: upstream timeout attempt=2 request=req-1819"}
+{"ts":"2026-11-17T18:02:46.000Z","service":"payment-service","level":"ERROR","msg":"payment provider timeout after 10000ms: upstream timeout attempt=3 request=req-1826"}
+{"ts":"2026-11-17T18:02:54.000Z","service":"payment-service","level":"ERROR","msg":"payment provider timeout after 10000ms: upstream timeout attempt=4 request=req-1833"}
+{"ts":"2026-11-17T18:03:02.000Z","service":"payment-service","level":"ERROR","msg":"payment provider timeout after 10000ms: upstream timeout attempt=5 request=req-1840"}
+{"ts":"2026-11-17T18:03:10.000Z","service":"payment-service","level":"ERROR","msg":"payment provider timeout after 10000ms: upstream timeout attempt=6 request=req-1847"}
+{"ts":"2026-11-17T18:03:18.000Z","service":"payment-service","level":"ERROR","msg":"payment provider timeout after 10000ms: upstream timeout attempt=7 request=req-1854"}
+{"ts":"2026-11-17T18:03:26.000Z","service":"payment-service","level":"ERROR","msg":"payment provider timeout after 10000ms: upstream timeout attempt=8 request=req-1861"}
+{"ts":"2026-11-17T18:03:34.000Z","service":"payment-service","level":"ERROR","msg":"payment provider timeout after 10000ms: upstream timeout attempt=9 request=req-1868"}
+{"ts":"2026-11-17T18:03:42.000Z","service":"payment-service","level":"ERROR","msg":"payment provider timeout after 10000ms: upstream timeout attempt=10 request=req-1875"}
+{"ts":"2026-11-17T18:03:50.000Z","service":"payment-service","level":"ERROR","msg":"payment provider timeout after 10000ms: upstream timeout attempt=11 request=req-1882"}
+{"ts":"2026-11-17T18:03:58.000Z","service":"payment-service","level":"ERROR","msg":"payment provider timeout after 10000ms: upstream timeout attempt=12 request=req-1889"}
+{"ts":"2026-11-17T18:04:06.000Z","service":"payment-service","level":"ERROR","msg":"payment provider timeout after 10000ms: upstream timeout attempt=13 request=req-1896"}
+{"ts":"2026-11-17T18:04:15.000Z","service":"payment-service","level":"WARN","msg":"circuit breaker opened for payment provider after repeated timeouts"}
+{"ts":"2026-11-17T18:04:22.000Z","service":"checkout-service","level":"ERROR","msg":"checkout failed: payment dependency unavailable request=req-1903"}
+{"ts":"2026-11-17T18:04:29.000Z","service":"checkout-service","level":"ERROR","msg":"checkout failed: payment dependency unavailable request=req-1910"}
+{"ts":"2026-11-17T18:04:36.000Z","service":"checkout-service","level":"ERROR","msg":"checkout failed: payment dependency unavailable request=req-1917"}
+{"ts":"2026-11-17T18:04:43.000Z","service":"checkout-service","level":"ERROR","msg":"checkout failed: payment dependency unavailable request=req-1924"}
+{"ts":"2026-11-17T18:04:50.000Z","service":"checkout-service","level":"ERROR","msg":"checkout failed: payment dependency unavailable request=req-1931"}
+{"ts":"2026-11-17T18:04:57.000Z","service":"checkout-service","level":"ERROR","msg":"checkout failed: payment dependency unavailable request=req-1938"}
+{"ts":"2026-11-17T18:05:04.000Z","service":"checkout-service","level":"ERROR","msg":"checkout failed: payment dependency unavailable request=req-1945"}
+{"ts":"2026-11-17T18:05:11.000Z","service":"checkout-service","level":"ERROR","msg":"checkout failed: payment dependency unavailable request=req-1952"}
+{"ts":"2026-11-17T18:05:18.000Z","service":"checkout-service","level":"ERROR","msg":"checkout failed: payment dependency unavailable request=req-1959"}
+{"ts":"2026-11-17T18:05:25.000Z","service":"checkout-service","level":"ERROR","msg":"checkout failed: payment dependency unavailable request=req-1966"}
+{"ts":"2026-11-17T18:05:32.000Z","service":"checkout-service","level":"ERROR","msg":"checkout failed: payment dependency unavailable request=req-1973"}
+{"ts":"2026-11-17T18:05:39.000Z","service":"checkout-service","level":"ERROR","msg":"checkout failed: payment dependency unavailable request=req-1980"}
+{"ts":"2026-11-17T18:05:45.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=502 path=/checkout request=req-1987"}
+{"ts":"2026-11-17T18:05:51.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=502 path=/checkout request=req-1994"}
+{"ts":"2026-11-17T18:05:57.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=502 path=/checkout request=req-2001"}
+{"ts":"2026-11-17T18:06:03.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=502 path=/checkout request=req-2008"}
+{"ts":"2026-11-17T18:06:09.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=502 path=/checkout request=req-2015"}
+{"ts":"2026-11-17T18:06:15.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=502 path=/checkout request=req-2022"}
+{"ts":"2026-11-17T18:06:21.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=502 path=/checkout request=req-2029"}
+{"ts":"2026-11-17T18:06:27.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=502 path=/checkout request=req-2036"}
+{"ts":"2026-11-17T18:06:33.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=502 path=/checkout request=req-2043"}
+{"ts":"2026-11-17T18:06:39.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=502 path=/checkout request=req-2050"}
+{"ts":"2026-11-17T18:06:45.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=502 path=/checkout request=req-2057"}
+{"ts":"2026-11-17T18:06:53.000Z","service":"payment-service","level":"WARN","msg":"connection pool usage rising for provider http client: active=27 of 30"}
+{"ts":"2026-11-17T18:07:02.000Z","service":"payment-service","level":"WARN","msg":"connection pool usage rising for provider http client: active=29 of 30"}
+{"ts":"2026-11-17T18:07:16.000Z","service":"payment-service","level":"ERROR","msg":"external provider api unavailable: health endpoint returned 503"}
+{"ts":"2026-11-17T18:07:46.000Z","service":"api-gateway","level":"INFO","msg":"request completed status=200 path=/home duration_ms=48"}
+{"ts":"2026-11-17T18:08:31.000Z","service":"payment-service","level":"INFO","msg":"payment provider recovered: health check passed latency_ms=210"}
+{"ts":"2026-11-17T18:08:41.000Z","service":"payment-service","level":"INFO","msg":"circuit breaker closed for payment provider"}
+{"ts":"2026-11-17T18:08:50.000Z","service":"payment-service","level":"INFO","msg":"payment succeeded provider_ref=pay-902 amount_cents=5100"}
+{"ts":"2026-11-17T18:09:01.000Z","service":"checkout-service","level":"INFO","msg":"checkout completed order=77131 status=200 duration_ms=255"}
+{"ts":"2026-11-17T18:09:14.000Z","service":"api-gateway","level":"INFO","msg":"request completed status=200 path=/checkout duration_ms=260"}

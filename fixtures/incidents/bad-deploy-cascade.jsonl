@@ -1,0 +1,65 @@
+{"ts":"2026-11-15T14:00:00.000Z","service":"api-gateway","level":"INFO","msg":"request completed status=200 path=/checkout duration_ms=160"}
+{"ts":"2026-11-15T14:00:20.000Z","service":"checkout-service","level":"INFO","msg":"checkout completed order=90210 status=200 duration_ms=175"}
+{"ts":"2026-11-15T14:00:45.000Z","service":"auth-service","level":"INFO","msg":"token validation ok user_count_active=312"}
+{"ts":"2026-11-15T14:01:15.000Z","service":"checkout-service","level":"INFO","msg":"deployment started for checkout-service version v2.14.0 build=7812"}
+{"ts":"2026-11-15T14:01:50.000Z","service":"checkout-service","level":"INFO","msg":"deployed version v2.14.0 is live: deployment completed for checkout-service"}
+{"ts":"2026-11-15T14:02:00.000Z","service":"checkout-service","level":"INFO","msg":"new version v2.14.0 handling traffic share=100"}
+{"ts":"2026-11-15T14:02:18.000Z","service":"checkout-service","level":"ERROR","msg":"TypeError: Cannot read properties of null (reading 'applyDiscount') at priceCart checkout.js:214 request=req-1343"}
+{"ts":"2026-11-15T14:02:23.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=500 path=/checkout duration_ms=88 request=req-1350"}
+{"ts":"2026-11-15T14:02:29.000Z","service":"checkout-service","level":"ERROR","msg":"TypeError: Cannot read properties of null (reading 'applyDiscount') at priceCart checkout.js:214 request=req-1357 cart=3300"}
+{"ts":"2026-11-15T14:02:35.000Z","service":"checkout-service","level":"ERROR","msg":"TypeError: Cannot read properties of null (reading 'applyDiscount') at priceCart checkout.js:214 request=req-1364 cart=3301"}
+{"ts":"2026-11-15T14:02:41.000Z","service":"checkout-service","level":"ERROR","msg":"TypeError: Cannot read properties of null (reading 'applyDiscount') at priceCart checkout.js:214 request=req-1371 cart=3302"}
+{"ts":"2026-11-15T14:02:47.000Z","service":"checkout-service","level":"ERROR","msg":"TypeError: Cannot read properties of null (reading 'applyDiscount') at priceCart checkout.js:214 request=req-1378 cart=3303"}
+{"ts":"2026-11-15T14:02:53.000Z","service":"checkout-service","level":"ERROR","msg":"TypeError: Cannot read properties of null (reading 'applyDiscount') at priceCart checkout.js:214 request=req-1385 cart=3304"}
+{"ts":"2026-11-15T14:02:59.000Z","service":"checkout-service","level":"ERROR","msg":"TypeError: Cannot read properties of null (reading 'applyDiscount') at priceCart checkout.js:214 request=req-1392 cart=3305"}
+{"ts":"2026-11-15T14:03:05.000Z","service":"checkout-service","level":"ERROR","msg":"TypeError: Cannot read properties of null (reading 'applyDiscount') at priceCart checkout.js:214 request=req-1399 cart=3306"}
+{"ts":"2026-11-15T14:03:11.000Z","service":"checkout-service","level":"ERROR","msg":"TypeError: Cannot read properties of null (reading 'applyDiscount') at priceCart checkout.js:214 request=req-1406 cart=3307"}
+{"ts":"2026-11-15T14:03:17.000Z","service":"checkout-service","level":"ERROR","msg":"TypeError: Cannot read properties of null (reading 'applyDiscount') at priceCart checkout.js:214 request=req-1413 cart=3308"}
+{"ts":"2026-11-15T14:03:23.000Z","service":"checkout-service","level":"ERROR","msg":"TypeError: Cannot read properties of null (reading 'applyDiscount') at priceCart checkout.js:214 request=req-1420 cart=3309"}
+{"ts":"2026-11-15T14:03:29.000Z","service":"checkout-service","level":"ERROR","msg":"TypeError: Cannot read properties of null (reading 'applyDiscount') at priceCart checkout.js:214 request=req-1427 cart=3310"}
+{"ts":"2026-11-15T14:03:35.000Z","service":"checkout-service","level":"ERROR","msg":"TypeError: Cannot read properties of null (reading 'applyDiscount') at priceCart checkout.js:214 request=req-1434 cart=3311"}
+{"ts":"2026-11-15T14:03:41.000Z","service":"checkout-service","level":"ERROR","msg":"TypeError: Cannot read properties of null (reading 'applyDiscount') at priceCart checkout.js:214 request=req-1441 cart=3312"}
+{"ts":"2026-11-15T14:03:47.000Z","service":"checkout-service","level":"ERROR","msg":"TypeError: Cannot read properties of null (reading 'applyDiscount') at priceCart checkout.js:214 request=req-1448 cart=3313"}
+{"ts":"2026-11-15T14:03:53.000Z","service":"checkout-service","level":"ERROR","msg":"TypeError: Cannot read properties of null (reading 'applyDiscount') at priceCart checkout.js:214 request=req-1455 cart=3314"}
+{"ts":"2026-11-15T14:03:59.000Z","service":"checkout-service","level":"ERROR","msg":"TypeError: Cannot read properties of null (reading 'applyDiscount') at priceCart checkout.js:214 request=req-1462 cart=3315"}
+{"ts":"2026-11-15T14:04:06.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=500 path=/checkout duration_ms=95 request=req-1469"}
+{"ts":"2026-11-15T14:04:13.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=500 path=/checkout duration_ms=95 request=req-1476"}
+{"ts":"2026-11-15T14:04:20.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=500 path=/checkout duration_ms=95 request=req-1483"}
+{"ts":"2026-11-15T14:04:27.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=500 path=/checkout duration_ms=95 request=req-1490"}
+{"ts":"2026-11-15T14:04:34.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=500 path=/checkout duration_ms=95 request=req-1497"}
+{"ts":"2026-11-15T14:04:41.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=500 path=/checkout duration_ms=95 request=req-1504"}
+{"ts":"2026-11-15T14:04:48.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=500 path=/checkout duration_ms=95 request=req-1511"}
+{"ts":"2026-11-15T14:04:55.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=500 path=/checkout duration_ms=95 request=req-1518"}
+{"ts":"2026-11-15T14:05:02.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=500 path=/checkout duration_ms=95 request=req-1525"}
+{"ts":"2026-11-15T14:05:09.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=500 path=/checkout duration_ms=95 request=req-1532"}
+{"ts":"2026-11-15T14:05:16.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=500 path=/checkout duration_ms=95 request=req-1539"}
+{"ts":"2026-11-15T14:05:23.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=500 path=/checkout duration_ms=95 request=req-1546"}
+{"ts":"2026-11-15T14:05:32.000Z","service":"auth-service","level":"INFO","msg":"token validation ok user_count_active=301"}
+{"ts":"2026-11-15T14:05:41.000Z","service":"inventory-service","level":"ERROR","msg":"failed to confirm reservation: checkout-service returned 500 request=req-1553"}
+{"ts":"2026-11-15T14:05:49.000Z","service":"inventory-service","level":"ERROR","msg":"reservation check failed: downstream checkout error request=req-1560"}
+{"ts":"2026-11-15T14:05:57.000Z","service":"inventory-service","level":"ERROR","msg":"reservation check failed: downstream checkout error request=req-1567"}
+{"ts":"2026-11-15T14:06:05.000Z","service":"inventory-service","level":"ERROR","msg":"reservation check failed: downstream checkout error request=req-1574"}
+{"ts":"2026-11-15T14:06:13.000Z","service":"inventory-service","level":"ERROR","msg":"reservation check failed: downstream checkout error request=req-1581"}
+{"ts":"2026-11-15T14:06:21.000Z","service":"inventory-service","level":"ERROR","msg":"reservation check failed: downstream checkout error request=req-1588"}
+{"ts":"2026-11-15T14:06:29.000Z","service":"inventory-service","level":"ERROR","msg":"reservation check failed: downstream checkout error request=req-1595"}
+{"ts":"2026-11-15T14:06:37.000Z","service":"inventory-service","level":"ERROR","msg":"reservation check failed: downstream checkout error request=req-1602"}
+{"ts":"2026-11-15T14:06:45.000Z","service":"inventory-service","level":"ERROR","msg":"reservation check failed: downstream checkout error request=req-1609"}
+{"ts":"2026-11-15T14:06:52.000Z","service":"inventory-service","level":"WARN","msg":"cache miss for inventory snapshot key inventory:snapshot:eu, falling back to database"}
+{"ts":"2026-11-15T14:06:58.000Z","service":"inventory-service","level":"WARN","msg":"cache miss for inventory snapshot key inventory:snapshot:us, falling back to database"}
+{"ts":"2026-11-15T14:07:09.000Z","service":"auth-service","level":"INFO","msg":"token validation ok user_count_active=298"}
+{"ts":"2026-11-15T14:07:24.000Z","service":"checkout-service","level":"WARN","msg":"error rate above threshold for version v2.14.0: 42 percent of requests failing"}
+{"ts":"2026-11-15T14:07:30.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=500 path=/cart duration_ms=101 request=req-1616"}
+{"ts":"2026-11-15T14:07:36.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=500 path=/cart duration_ms=101 request=req-1623"}
+{"ts":"2026-11-15T14:07:42.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=500 path=/cart duration_ms=101 request=req-1630"}
+{"ts":"2026-11-15T14:07:48.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=500 path=/cart duration_ms=101 request=req-1637"}
+{"ts":"2026-11-15T14:07:54.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=500 path=/cart duration_ms=101 request=req-1644"}
+{"ts":"2026-11-15T14:08:00.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=500 path=/cart duration_ms=101 request=req-1651"}
+{"ts":"2026-11-15T14:08:06.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=500 path=/cart duration_ms=101 request=req-1658"}
+{"ts":"2026-11-15T14:08:12.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=500 path=/cart duration_ms=101 request=req-1665"}
+{"ts":"2026-11-15T14:08:18.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=500 path=/cart duration_ms=101 request=req-1672"}
+{"ts":"2026-11-15T14:08:38.000Z","service":"checkout-service","level":"INFO","msg":"rollback initiated for checkout-service to version v2.13.2"}
+{"ts":"2026-11-15T14:09:03.000Z","service":"checkout-service","level":"INFO","msg":"rollback completed: version v2.13.2 is live for checkout-service"}
+{"ts":"2026-11-15T14:09:13.000Z","service":"checkout-service","level":"INFO","msg":"checkout completed order=90244 status=200 duration_ms=168"}
+{"ts":"2026-11-15T14:09:25.000Z","service":"api-gateway","level":"INFO","msg":"request completed status=200 path=/checkout duration_ms=172"}
+{"ts":"2026-11-15T14:09:40.000Z","service":"inventory-service","level":"INFO","msg":"reservation confirmed status=200 request=req-1679"}
+{"ts":"2026-11-15T14:09:58.000Z","service":"checkout-service","level":"INFO","msg":"service healthy: error rate back to normal for version v2.13.2"}

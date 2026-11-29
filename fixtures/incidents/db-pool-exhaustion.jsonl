@@ -1,0 +1,69 @@
+{"ts":"2026-11-14T09:00:00.000Z","service":"api-gateway","level":"INFO","msg":"request completed status=200 path=/home duration_ms=42"}
+{"ts":"2026-11-14T09:00:18.000Z","service":"checkout-service","level":"INFO","msg":"checkout completed order=88121 status=200 duration_ms=180"}
+{"ts":"2026-11-14T09:00:40.000Z","service":"postgres","level":"INFO","msg":"checkpoint complete wrote=812 buffers"}
+{"ts":"2026-11-14T09:01:10.000Z","service":"worker","level":"INFO","msg":"scheduled job nightly-report started job_id=rep-441"}
+{"ts":"2026-11-14T09:01:22.000Z","service":"worker","level":"INFO","msg":"nightly-report opened transaction for full table scan table=orders"}
+{"ts":"2026-11-14T09:02:07.000Z","service":"postgres","level":"WARN","msg":"long running transaction detected duration_s=61 pid=2214 table=orders"}
+{"ts":"2026-11-14T09:02:37.000Z","service":"checkout-service","level":"INFO","msg":"checkout completed order=88122 status=200 duration_ms=210"}
+{"ts":"2026-11-14T09:03:15.000Z","service":"postgres","level":"WARN","msg":"connection pool usage rising: active=38 idle=4 waiting=2 pool size=50"}
+{"ts":"2026-11-14T09:03:40.000Z","service":"worker","level":"INFO","msg":"nightly-report still running rows_scanned=1840000"}
+{"ts":"2026-11-14T09:04:20.000Z","service":"postgres","level":"WARN","msg":"connection pool usage at 88 percent: active=44 idle=1 waiting=6 pool size=50"}
+{"ts":"2026-11-14T09:04:40.000Z","service":"checkout-service","level":"WARN","msg":"connection pool wait detected: waiting for connection queue=6"}
+{"ts":"2026-11-14T09:04:55.000Z","service":"checkout-service","level":"ERROR","msg":"connection pool exhausted: timeout waiting for a connection after 5000ms request=req-1007"}
+{"ts":"2026-11-14T09:05:03.000Z","service":"checkout-service","level":"ERROR","msg":"could not obtain a connection for checkout query request=req-1014"}
+{"ts":"2026-11-14T09:05:09.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=500 path=/checkout duration_ms=5012 request=req-1021"}
+{"ts":"2026-11-14T09:05:16.000Z","service":"checkout-service","level":"ERROR","msg":"connection pool exhausted: timeout waiting for a connection after 5000ms request=req-1028 attempt=0"}
+{"ts":"2026-11-14T09:05:23.000Z","service":"checkout-service","level":"ERROR","msg":"connection pool exhausted: timeout waiting for a connection after 5000ms request=req-1035 attempt=1"}
+{"ts":"2026-11-14T09:05:30.000Z","service":"checkout-service","level":"ERROR","msg":"connection pool exhausted: timeout waiting for a connection after 5000ms request=req-1042 attempt=2"}
+{"ts":"2026-11-14T09:05:37.000Z","service":"checkout-service","level":"ERROR","msg":"connection pool exhausted: timeout waiting for a connection after 5000ms request=req-1049 attempt=3"}
+{"ts":"2026-11-14T09:05:44.000Z","service":"checkout-service","level":"ERROR","msg":"connection pool exhausted: timeout waiting for a connection after 5000ms request=req-1056 attempt=4"}
+{"ts":"2026-11-14T09:05:51.000Z","service":"checkout-service","level":"ERROR","msg":"connection pool exhausted: timeout waiting for a connection after 5000ms request=req-1063 attempt=5"}
+{"ts":"2026-11-14T09:05:58.000Z","service":"checkout-service","level":"ERROR","msg":"connection pool exhausted: timeout waiting for a connection after 5000ms request=req-1070 attempt=6"}
+{"ts":"2026-11-14T09:06:05.000Z","service":"checkout-service","level":"ERROR","msg":"connection pool exhausted: timeout waiting for a connection after 5000ms request=req-1077 attempt=7"}
+{"ts":"2026-11-14T09:06:12.000Z","service":"checkout-service","level":"ERROR","msg":"connection pool exhausted: timeout waiting for a connection after 5000ms request=req-1084 attempt=8"}
+{"ts":"2026-11-14T09:06:19.000Z","service":"checkout-service","level":"ERROR","msg":"connection pool exhausted: timeout waiting for a connection after 5000ms request=req-1091 attempt=9"}
+{"ts":"2026-11-14T09:06:26.000Z","service":"checkout-service","level":"ERROR","msg":"connection pool exhausted: timeout waiting for a connection after 5000ms request=req-1098 attempt=10"}
+{"ts":"2026-11-14T09:06:33.000Z","service":"checkout-service","level":"ERROR","msg":"connection pool exhausted: timeout waiting for a connection after 5000ms request=req-1105 attempt=11"}
+{"ts":"2026-11-14T09:06:40.000Z","service":"checkout-service","level":"ERROR","msg":"connection pool exhausted: timeout waiting for a connection after 5000ms request=req-1112 attempt=12"}
+{"ts":"2026-11-14T09:06:47.000Z","service":"checkout-service","level":"ERROR","msg":"connection pool exhausted: timeout waiting for a connection after 5000ms request=req-1119 attempt=13"}
+{"ts":"2026-11-14T09:06:53.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=500 path=/checkout duration_ms=5000 request=req-1126"}
+{"ts":"2026-11-14T09:06:59.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=500 path=/checkout duration_ms=5001 request=req-1133"}
+{"ts":"2026-11-14T09:07:05.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=500 path=/checkout duration_ms=5002 request=req-1140"}
+{"ts":"2026-11-14T09:07:11.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=500 path=/checkout duration_ms=5003 request=req-1147"}
+{"ts":"2026-11-14T09:07:17.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=500 path=/checkout duration_ms=5004 request=req-1154"}
+{"ts":"2026-11-14T09:07:23.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=500 path=/checkout duration_ms=5005 request=req-1161"}
+{"ts":"2026-11-14T09:07:29.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=500 path=/checkout duration_ms=5006 request=req-1168"}
+{"ts":"2026-11-14T09:07:35.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=500 path=/checkout duration_ms=5007 request=req-1175"}
+{"ts":"2026-11-14T09:07:41.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=500 path=/checkout duration_ms=5008 request=req-1182"}
+{"ts":"2026-11-14T09:07:47.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=500 path=/checkout duration_ms=5009 request=req-1189"}
+{"ts":"2026-11-14T09:07:53.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=500 path=/checkout duration_ms=50010 request=req-1196"}
+{"ts":"2026-11-14T09:07:59.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=500 path=/checkout duration_ms=50011 request=req-1203"}
+{"ts":"2026-11-14T09:08:08.000Z","service":"auth-service","level":"INFO","msg":"token validation ok user_count_active=204"}
+{"ts":"2026-11-14T09:08:15.000Z","service":"checkout-service","level":"ERROR","msg":"connection pool exhausted: timeout waiting for a connection after 5000ms request=req-1210"}
+{"ts":"2026-11-14T09:08:22.000Z","service":"checkout-service","level":"ERROR","msg":"connection pool exhausted: timeout waiting for a connection after 5000ms request=req-1217"}
+{"ts":"2026-11-14T09:08:29.000Z","service":"checkout-service","level":"ERROR","msg":"connection pool exhausted: timeout waiting for a connection after 5000ms request=req-1224"}
+{"ts":"2026-11-14T09:08:36.000Z","service":"checkout-service","level":"ERROR","msg":"connection pool exhausted: timeout waiting for a connection after 5000ms request=req-1231"}
+{"ts":"2026-11-14T09:08:43.000Z","service":"checkout-service","level":"ERROR","msg":"connection pool exhausted: timeout waiting for a connection after 5000ms request=req-1238"}
+{"ts":"2026-11-14T09:08:50.000Z","service":"checkout-service","level":"ERROR","msg":"connection pool exhausted: timeout waiting for a connection after 5000ms request=req-1245"}
+{"ts":"2026-11-14T09:09:00.000Z","service":"postgres","level":"ERROR","msg":"too many connections: remaining connection slots are reserved for superuser"}
+{"ts":"2026-11-14T09:09:09.000Z","service":"checkout-service","level":"ERROR","msg":"checkout failed: failed to acquire connection from pool request=req-1252"}
+{"ts":"2026-11-14T09:09:17.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=503 path=/checkout request=req-1259"}
+{"ts":"2026-11-14T09:09:25.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=503 path=/checkout request=req-1266"}
+{"ts":"2026-11-14T09:09:33.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=503 path=/checkout request=req-1273"}
+{"ts":"2026-11-14T09:09:41.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=503 path=/checkout request=req-1280"}
+{"ts":"2026-11-14T09:09:49.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=503 path=/checkout request=req-1287"}
+{"ts":"2026-11-14T09:09:57.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=503 path=/checkout request=req-1294"}
+{"ts":"2026-11-14T09:10:05.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=503 path=/checkout request=req-1301"}
+{"ts":"2026-11-14T09:10:13.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=503 path=/checkout request=req-1308"}
+{"ts":"2026-11-14T09:10:21.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=503 path=/checkout request=req-1315"}
+{"ts":"2026-11-14T09:10:29.000Z","service":"api-gateway","level":"ERROR","msg":"request failed status=503 path=/checkout request=req-1322"}
+{"ts":"2026-11-14T09:10:35.000Z","service":"checkout-service","level":"WARN","msg":"dependency timeout: postgres query exceeded 3000ms budget request=req-1329"}
+{"ts":"2026-11-14T09:10:44.000Z","service":"checkout-service","level":"WARN","msg":"dependency timeout: postgres query exceeded 3000ms budget request=req-1336"}
+{"ts":"2026-11-14T09:10:56.000Z","service":"worker","level":"WARN","msg":"nightly-report holding 12 connections while scanning table=orders"}
+{"ts":"2026-11-14T09:11:16.000Z","service":"api-gateway","level":"INFO","msg":"request completed status=200 path=/home duration_ms=55"}
+{"ts":"2026-11-14T09:11:46.000Z","service":"worker","level":"INFO","msg":"nightly-report job killed by operator to release connections job_id=rep-441"}
+{"ts":"2026-11-14T09:11:56.000Z","service":"postgres","level":"INFO","msg":"connection pool recovered: active=9 idle=31 waiting=0 pool size=50"}
+{"ts":"2026-11-14T09:12:04.000Z","service":"checkout-service","level":"INFO","msg":"checkout completed order=88130 status=200 duration_ms=190"}
+{"ts":"2026-11-14T09:12:18.000Z","service":"api-gateway","level":"INFO","msg":"request completed status=200 path=/checkout duration_ms=230"}
+{"ts":"2026-11-14T09:12:38.000Z","service":"postgres","level":"INFO","msg":"checkpoint complete wrote=402 buffers"}
+{"ts":"2026-11-14T09:13:03.000Z","service":"checkout-service","level":"INFO","msg":"service healthy: connection pool stable active=11"}
